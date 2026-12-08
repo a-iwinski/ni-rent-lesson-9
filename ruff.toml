@@ -1,0 +1,14 @@
+line-length = 88
+
+[lint]
+select = ["ALL"]
+ignore = [
+    "D203",    # konflikt z D211
+    "D213",    # konflikt z D212
+    "CPY001",  # brak nagłówka copyright - zbędne w projekcie szkolnym
+    "COM812",  # konflikt z formatterem
+    "ISC001",  # konflikt z formatterem
+]
+
+[lint.per-file-ignores]
+"tests/*" = ["S101", "D", "ANN", "PLR2004"]

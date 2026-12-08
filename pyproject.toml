@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "pydantic>=2.12.5",
+    "ruff>=0.17.6",
 ]
 
 [dependency-groups]
